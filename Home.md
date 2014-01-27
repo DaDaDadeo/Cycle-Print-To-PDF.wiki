@@ -1,1 +1,1 @@
-Welcome to the GetCycle wiki!
+![](https://drive.google.com/file/d/0B_b3AEwoLm1EOWtXa3ZoZi00Y2s/edit?usp=sharing)
