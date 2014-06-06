@@ -1,7 +1,7 @@
 Welcome to the Batch-Capture wiki!
 
 To view an online example of the graph, click on the link and at the prompt, enter a cycle number: 
-* 16 (short cycle)
+* 19 (short cycle)
 * 20 (Longer cycle)
 * 21 (cycle with an alarm)
 
