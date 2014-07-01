@@ -1,4 +1,4 @@
-Welcome to the Batch-Capture wiki!
+Welcome to the GetCycle wiki!
 
 To view an online example of the graph, click on the link and at the prompt, enter a cycle number: 
 * 19 (short cycle)
