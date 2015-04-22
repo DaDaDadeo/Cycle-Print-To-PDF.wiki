@@ -2,9 +2,9 @@ Welcome to the GetCycle wiki!
 
 The links are PDF prints of the example texts using the libHaru program:
 
-[cycle_39_example.pdf](http://www.dadadadeo.operamail.com/graphs/cycle_39_example.pdf)
+[cycle_39_example.pdf](http://www.dadadadeo.operamail.com/graphs/pdf/cycle_39_example.pdf)
 
-[degree_sign_change.pdf](http://www.dadadadeo.operamail.com/graphs/degree_sign_change.pdf)
+[degree_sign_change.pdf](http://www.dadadadeo.operamail.com/graphs/pdf/degree_sign_change.pdf)
 
 To view an online example of the graph, click on the link and at the prompt, enter a cycle number: 
 * 19 (short cycle)
